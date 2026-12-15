@@ -24,7 +24,7 @@ Part of the [Full Stack Skills](https://github.com/partme-ai/full-stack-skills) 
 | `ascii-table-renderer` | `render_table.py` | Render structured data as aligned ASCII tables |
 | `ascii-terminal-animation-pack` | `matrix_demo.py` | Terminal animations / screensaver-style output |
 | `ascii-text-art-library` | `generate_templates.py` | Reusable ASCII text templates (titles, dividers, boxes) |
-| `cli-ascii-logo` | `generate_logo.py` | CLI ASCII art logo/banner (box drawing, 24-bit ANSI gradient) |
+| `ascii-cli-logo` | `generate_logo.py` | CLI ASCII art logo/banner (box drawing, 24-bit ANSI gradient) |
 
 ## Directory Structure
 

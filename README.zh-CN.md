@@ -54,7 +54,7 @@ npx skills add full-stack-skills/ascii-skills --skill <skill-name>
 | `ascii-table-renderer` | Render structured data as aligned ASCII tables (column width rules, truncate/wrap, border styles, compact/readable va... |
 | `ascii-terminal-animation-pack` | Plan and generate terminal ASCII animations/screensaver-style output (FPS, refresh rules, loop policy, low-flicker gu... |
 | `ascii-text-art-library` | Generate a reusable ASCII-only text template library (titles, dividers, notice boxes, slogans/CTA), with naming conve... |
-| `cli-ascii-logo` | 生成 CLI 的 ASCII 艺术 Logo/Banner（支持 box drawing 边框、█ 块字符、ANSI 24-bit 渐变色）并提供可运行脚本与集成代码。适用于“做一个像 Spec Kit CLI 的终端 Logo / ... |
+| `ascii-cli-logo` | 生成 CLI 的 ASCII 艺术 Logo/Banner（支持 box drawing 边框、█ 块字符、ANSI 24-bit 渐变色）并提供可运行脚本与集成代码。适用于“做一个像 Spec Kit CLI 的终端 Logo / ... |
 
 ## 🤖 支持的智能体
 
