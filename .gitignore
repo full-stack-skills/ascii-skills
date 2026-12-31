@@ -134,6 +134,9 @@ CLAUDE.md
 input/
 trace-report-*.md
 
+# OpenSpec generates these development skills locally.
+/.*/skills/openspec-*/
+
 ### Local databases ###
 **/*.db
 /agentdb.rvf
